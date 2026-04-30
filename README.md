@@ -10,8 +10,8 @@ A streamlined, high-performance completion engine for online courses. Designed w
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com/vikas-bhat-d/vtu-course-automation.git
-cd vtu-course-automation
+git clone https://github.com/Rohanvernekarr/automation-agent.git
+cd automation-agent
 npm install
 npm run server
 ```

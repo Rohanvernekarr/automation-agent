@@ -14,7 +14,11 @@
     "automation",
     "education"
   ],
-  "author": "Vikas Bhat D",
+  "author": "Rohan Vernekarr",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rohanvernekarr/automation-agent.git"
+  },
   "license": "MIT",
   "type": "commonjs",
   "dependencies": {
