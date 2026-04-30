@@ -1,4 +1,4 @@
-# VTU Autopilot v2.5
+# VTU Autopilot 
 
 A streamlined, high-performance completion engine for online courses. Designed with a premium monochrome aesthetic and real-time terminal progress reporting.
 
