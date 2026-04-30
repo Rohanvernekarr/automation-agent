@@ -2,7 +2,7 @@
 
 A streamlined, high-performance completion engine for online courses. Designed with a premium monochrome aesthetic and real-time terminal progress reporting.
 
-> **Credits**: Originally developed by **Vikas D Bhat**. Simplified and enhanced for a minimalist "noir" experience.
+> **Credits**: Originally developed by [Vikas D Bhat](https://github.com/vikas-bhat-d). Simplified and enhanced for a minimalist "noir" experience.
 
 ---
 
