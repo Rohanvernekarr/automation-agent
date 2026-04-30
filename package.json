@@ -1,7 +1,7 @@
 {
-  "name": "vtu-autopilot",
+  "name": "autopilot",
   "version": "2.0.0",
-  "description": "Auto-complete VTU online courses. Because 166 lectures is not it.",
+  "description": "Auto-complete online courses. Because 166 lectures is not it.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",

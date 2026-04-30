@@ -1,4 +1,4 @@
-# VTU Autopilot 
+# Autopilot 
 
 A streamlined, high-performance completion engine for online courses. Designed with a premium monochrome aesthetic and real-time terminal progress reporting.
 
@@ -45,7 +45,7 @@ npm start
 ## Features
 - **Minimalist Noir UI**: High-contrast, black-and-white interface for focused work.
 - **Persistent Multi-Bar Progress**: See the live completion status of every video in a batch simultaneously.
-- **Smart Retries**: Automatic backoff and session management to handle VTU server overloads.
+- **Smart Retries**: Automatic backoff and session management to handle server overloads.
 - **Redis Support**: Optional job persistence (Upstash compatible).
 
 ## Technical Note
